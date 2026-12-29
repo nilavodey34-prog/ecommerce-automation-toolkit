@@ -1,0 +1,3 @@
+sku,selling_price,purchase_cost,shipping_cost,packaging_cost,ad_cost,other_cost,fee_pct,tax_cost
+DEMO-001,250,90,35,10,15,5,10,0
+DEMO-002,120,80,30,8,5,0,10,0
